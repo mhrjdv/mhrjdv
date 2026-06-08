@@ -78,14 +78,11 @@ for WhatsApp group-mention identity normalization.
 
 ---
 
-### 📊 GitHub at a glance
+### 📊 Activity
 
-<div align="center">
-
-![Mihir's GitHub stats](https://github-readme-stats.vercel.app/api?username=mhrjdv&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=graywhite&title_color=111111&icon_color=111111)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mhrjdv&layout=compact&hide_border=true&theme=graywhite&title_color=111111&langs_count=8)
-
-</div>
+My contribution graph reflects steady, year-round shipping — most of it across
+private product and client repositories. The pinned repositories below are a
+public slice of the work; there's a lot more behind the scenes.
 
 ---
 
